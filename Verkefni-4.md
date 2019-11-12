@@ -6,6 +6,10 @@ Spurning 3. Analog pinnarnir hafa bara tvær stöður, kveikt og slökkt en digi
 
 Spurning 4. Pulse Width Modulation also known as digitalWrite is something that has many uses it can be used in lights, hydraulics and more. Well when you adjust the PWM value or digitalWrite output you are only reducing the time between PWM pulses you are not actually controlling the amount of electricity
 
-Verkefni 4.3: 
 
-Rauða ljósið var smá dauft en Verkefni 4.2: <iframe width="560" height="315" src="https://www.youtube.com/embed/rf6vuST5_6M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+Rauða ljósið var smá dauft en Verkefni 4.2: https://www.youtube.com/watch?v=rf6vuST5_6M
+
+
+
+Verkefni 4.3: https://www.youtube.com/watch?v=7HwQAyxtaa0
