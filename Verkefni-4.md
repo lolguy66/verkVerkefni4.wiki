@@ -8,8 +8,8 @@ Spurning 4. Pulse Width Modulation also known as digitalWrite is something that 
 
 
 
-Rauða ljósið var smá dauft en Verkefni 4.2: https://www.youtube.com/watch?v=rf6vuST5_6M
+Verkefni 4.2: https://www.youtube.com/watch?v=rf6vuST5_6M
 
 
 
-Verkefni 4.3: https://www.youtube.com/watch?v=7HwQAyxtaa0
+Rauða ljósið var smá dauft en Verkefni 4.3: https://www.youtube.com/watch?v=7HwQAyxtaa0
